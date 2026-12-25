@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061915">
+  <title>Feliz Navidad, Familia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="aurora aurora-a"></div>
+  <div class="aurora aurora-b"></div>
+
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow"><span></span> UNA NOCHE PARA AGRADECER <span></span></p>
+      <h1>Feliz Navidad <em>Familia</em></h1>
+      <p class="subtitle">Que la magia de esta noche ilumine cada corazón.</p>
+    </header>
+
+    <section class="tree-stage" aria-label="Pino navideño animado">
+      <div class="halo"></div>
+      <div class="tree-scene">
+        <div class="star">★</div>
+        <div class="tree-layer layer-one"></div>
+        <div class="tree-layer layer-two"></div>
+        <div class="tree-layer layer-three"></div>
+        <div class="trunk"></div>
+
+        <div class="light-string string-one"></div>
+        <div class="light-string string-two"></div>
+        <div class="light-string string-three"></div>
+
+        <span class="bulb bulb-1 red"></span><span class="bulb bulb-2 gold"></span>
+        <span class="bulb bulb-3 blue"></span><span class="bulb bulb-4 red"></span>
+        <span class="bulb bulb-5 gold"></span><span class="bulb bulb-6 blue"></span>
+        <span class="bulb bulb-7 red"></span><span class="bulb bulb-8 gold"></span>
+        <span class="bulb bulb-9 blue"></span><span class="bulb bulb-10 red"></span>
+        <span class="bulb bulb-11 gold"></span><span class="bulb bulb-12 blue"></span>
+
+        <span class="bauble bauble-1"></span><span class="bauble bauble-2"></span>
+        <span class="bauble bauble-3"></span><span class="bauble bauble-4"></span>
+        <span class="bauble bauble-5"></span><span class="bauble bauble-6"></span>
+        <span class="bauble bauble-7"></span><span class="bauble bauble-8"></span>
+        <span class="bauble bauble-9"></span>
+        <div class="tree-shine"></div>
+      </div>
+      <div class="floor-shadow"></div>
+    </section>
+
+    <section class="message-card">
+      <div class="ornament-line">✧ ❧ ✧</div>
+      <p class="kicker">CON TODO MI CARIÑO</p>
+      <h2>Un abrazo lleno de amor</h2>
+      <p>
+        Que esta Navidad llegue a sus hogares con <strong>paz, salud y alegría</strong>.
+        Que nunca falten motivos para sonreír, fuerzas para cumplir sus sueños
+        y amor para mantenernos siempre unidos.
+      </p>
+      <p>
+        Deseo de todo corazón que Dios bendiga a cada uno de ustedes,
+        cuide sus hogares y llene sus vidas de esperanza, prosperidad y muchas cosas buenas.
+        Que estas bendiciones acompañen siempre a nuestra familia.
+      </p>
+      <p class="blessing">¡Bendiciones, hermanos! Que Dios los cuide y los acompañe siempre.</p>
+      <div class="signature">
+        <span>Atentamente,</span>
+        <strong>José Héctor</strong>
+        <span class="heart">♥</span>
+      </div>
+      <div class="closing">¡Feliz Navidad! 🎄</div>
+    </section>
+
+    <footer>✧ Que la luz de la Navidad viva siempre en nuestra familia ✧</footer>
+  </main>
+
+  <button class="snow-control" id="snowToggle" type="button" aria-pressed="true">
+    <span>❄</span> Pausar nieve
+  </button>
+  <script src="script.js"></script>
+</body>
+</html>
